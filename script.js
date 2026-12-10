@@ -70,7 +70,7 @@ const promptChips = document.querySelectorAll("[data-question]");
 
 const personalProfile = {
   name: "Jordan",
-  currentRole: "TISO DevSecOps & Application Security Engineer at OCBC",
+  currentRole: "Enterprise Security Engineer at ByteDance",
   base: "Singapore",
   interests: ["tennis", "audio products", "AI security tools"],
   audioBlog:
@@ -88,14 +88,24 @@ const knowledge = [
       `I am strongest where AppSec meets delivery: Python automation, CI/CD security workflows, SAST/SCA/DAST/IAST adoption, Jira workflow design, and hands-on developer remediation support. ${personalProfile.personalPitch}`
   },
   {
-    keys: ["work", "ocbc", "experience", "current", "role"],
+    keys: ["management associate", "ocbc ma", "rotation", "procurement"],
     answer:
-      `I have worked at OCBC since June 2022, and I currently work as a ${personalProfile.currentRole}. I support secure releases, code review, CVE remediation, vendor rollout, and developer guidance.`
+      "I was an OCBC Management Associate from Jun 2022 to Jun 2023. My rotations covered web application security testing, Java microservice APIs for an internal HCM application, and software procurement."
+  },
+  {
+    keys: ["ocbc", "tiso"],
+    answer:
+      "At OCBC I worked in DevSecOps and Application Security as a TISO from Jul 2023 to Oct 2025. I reviewed code, tested web applications with Burp Suite, tracked CVE fixes against SLAs, and reviewed releases for production."
+  },
+  {
+    keys: ["work", "bytedance", "experience", "current", "role"],
+    answer:
+      `I've been an ${personalProfile.currentRole} since Nov 2025. I work on endpoint, network, identity, and email security, manage vulnerabilities, and automate security operations.`
   },
   {
     keys: ["automation", "python", "pipeline", "ci/cd", "cicd", "jira"],
     answer:
-      "I have built Python automation to reduce manual CI/CD security processes, and I have designed Jira workflows that improve turnaround time, traceability, and request handling."
+      "At OCBC I used Python and Jira to automate workflows and worked on CI/CD security gates. At ByteDance I use Jenkins pipelines for infrastructure as code and build AI-assisted workflows for security operations."
   },
   {
     keys: ["tools", "security", "sast", "sca", "dast", "iast", "burp", "nmap"],
