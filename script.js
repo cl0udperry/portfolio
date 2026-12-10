@@ -144,7 +144,7 @@ const knowledge = [
   {
     keys: ["contact", "email", "github", "website"],
     answer:
-      "You can reach me by email at jordanleong007@gmail.com, visit semio-ai.com, or review my GitHub work at github.com/cl0udperry."
+      "You can reach me by email at jordanleong007@gmail.com or review my GitHub work at github.com/cl0udperry."
   }
 ];
 
