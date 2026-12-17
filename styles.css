@@ -89,6 +89,7 @@ nav ul a { color: rgba(0,0,0,.8); }
 .half .tile h2 { font-size: clamp(34px, 4.2vw, 48px); }
 .half .tile .sub { font-size: 19px; }
 .half .tile .links { margin-bottom: 0; }
+.tile .aside { font-size: 14px; color: var(--muted); margin: 0; }
 
 /* Work */
 section.block { padding-top: 110px; padding-bottom: 40px; }
