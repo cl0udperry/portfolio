@@ -10,7 +10,7 @@
   --sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 48px; }
 body { margin: 0; color: var(--ink); background: #fff; font: 17px/1.47 var(--sans); letter-spacing: -0.012em; -webkit-font-smoothing: antialiased; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -79,7 +79,7 @@ nav ul a { color: rgba(0,0,0,.8); }
 .phone.side .island { top: 9px; height: 17px; width: 26%; }
 
 /* Browser window */
-.window { max-width: 900px; margin: 0 auto; border-radius: 14px 14px 0 0; overflow: hidden; background: #fff; box-shadow: 0 -10px 60px rgba(0, 200, 200, .10); border: 1px solid #263132; border-bottom: 0; height: 470px; }
+.window { max-width: 900px; margin: 0 auto; border-radius: 14px 14px 0 0; overflow: hidden; background: #fff; box-shadow: 0 -10px 60px rgba(0, 200, 200, .10); border: 1px solid #263132; border-bottom: 0; max-height: 470px; }
 .window .bar { height: 30px; background: #1e2627; display: flex; align-items: center; gap: 7px; padding: 0 12px; }
 .window .bar i { width: 11px; height: 11px; border-radius: 50%; background: #4a5556; display: block; }
 .window img { width: 100%; display: block; }
@@ -132,7 +132,7 @@ footer a { color: var(--muted); }
   .phones { height: 330px; gap: 14px; }
   .phone { width: 200px; }
   .phone.side { display: none; }
-  .window { height: 300px; }
+  .window { max-height: 300px; }
   .half { grid-template-columns: 1fr; }
   .role { grid-template-columns: 1fr; gap: 6px; }
   .role ul { columns: 1; }
@@ -140,4 +140,15 @@ footer a { color: var(--muted); }
   .specs div:nth-child(3) { border-left: 0; padding-left: 0; }
   .specs div:nth-child(n+3) { border-top: 1px solid var(--hair); }
   .tools { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 360px) {
+  nav ul { gap: 12px; }
+  .specs, .tools { grid-template-columns: 1fr; }
+  .specs div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--hair); }
+  .contact .btn { max-width: 100%; overflow-wrap: anywhere; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
